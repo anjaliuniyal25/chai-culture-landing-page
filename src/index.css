@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@keyframes float {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 -400px;
+  }
+}
